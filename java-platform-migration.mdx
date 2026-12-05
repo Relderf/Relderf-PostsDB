@@ -1,0 +1,21 @@
+---
+title: 'Legacy Java from WebSphere to Kubernetes'
+summary: 'Migration and containerization of approximately 60–80 legacy Java applications at ARBA.'
+period: '2023–2026'
+tags: ['Java', 'WebSphere', 'Tomcat', 'Docker', 'Kubernetes', 'Jenkins', 'Argo CD', 'Harbor']
+---
+
+At ARBA, I worked on moving roughly 60–80 legacy Java applications from WebSphere Application Server to Kubernetes. With one application, “I’ll remember how I did it” might still sound like a plan. With sixty or more, I’d rather have the steps written down.
+
+The applications moved from **WebSphere** to **Tomcat**, were packaged as Docker images, and ran on **Kubernetes**. That’s the runtime side of the story. On the delivery side, **Jenkins** handled builds, **Harbor** stored the images, and **Argo CD** deployed them to Kubernetes.
+
+<figure className="post-flow">
+  <figcaption>From the old application server to the new runtime</figcaption>
+  <ol>
+    <li>WebSphere</li>
+    <li>Tomcat + Docker</li>
+    <li>Kubernetes</li>
+  </ol>
+</figure>
+
+For my undergraduate thesis, I wrote a reproducible guide for that migration. I wrote it with one question in mind: could someone follow the process without me sitting next to them? That’s the kind of documentation I want when it’s my turn to pick up an application someone else has been working on.
